@@ -1,10 +1,10 @@
-// [nama, harga, keterangan, foto, ID]  (ID jangan diubah)
+
 const P = [
-  ["Ganci Rectangle", 5000, "4,5 x 5 cm, sudah cetak foto", "foto-5", "rectangle"],
-  ["Ganci Photostrip", 6000, "2,9 x 6,3 cm, sudah cetak foto", "foto-6", "photostrip"],
+  ["Ganci Rectangle", 5000, "4,5 x 5 cm, sudah include cetak foto", "foto-5", "rectangle"],
+  ["Ganci Photostrip", 6000, "2,9 x 6,3 cm, sudah include cetak foto", "foto-6", "photostrip"],
   ["Paket 1: Lonceng", 8000, "Ganci, cetak foto, dan lonceng", "foto-7", "paket-lonceng"],
   ["Paket 2: Macrame", 12000, "Ganci, cetak foto, dan macrame", "foto-1", "paket-macrame"],
-  ["Paket 3: Mini album", 15000, "Ganci mini album dan cetak foto", "foto-8", "paket-album"],
+  ["Paket 3: Mini album", 20000, "Ganci mini album dan cetak foto", "foto-8", "paket-album"],
   ["Ganci tanpa cetak", 3000, "Satuan", "", "ganci-polos"],
   ["Mini album tanpa cetak", 10000, "Satuan", "", "album-polos"],
   ["Lonceng saja", 2000, "Satuan", "", "lonceng"],
