@@ -11,8 +11,14 @@
       href="https://fonts.googleapis.com/css2?family=Gaegu:wght@700&family=Nunito:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=2" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.css" />
+  <style>
+.warna{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-width:720px;margin:8px 0 24px}
+.warna button{font:700 .9rem Nunito,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--sky);border-radius:14px;padding:4px;cursor:pointer}
+.warna img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.warna button[aria-pressed=true]{border-color:var(--ink);background:var(--sun)}
+</style>
   </head>
   <body>
     <nav aria-label="Menu utama">
@@ -40,7 +46,7 @@
       <div
         style="flex-basis: 100%; display: flex; gap: 18px; overflow-x: auto; white-space: nowrap"
       >
-        <a href="#beranda">Beranda</a><a href="#katalog">Produk</a><a href="#promo">Daftar harga</a
+        <a href="#beranda">Beranda</a><a href="#katalog">Produk</a><a href="#warna">Warna</a><a href="#promo">Daftar harga</a
         ><a href="#cara">Cara pesan</a><a href="#kontak">Kontak</a>
       </div>
     </nav>
@@ -75,6 +81,10 @@
       <p id="hasil" aria-live="polite"></p>
 <p id="kosong" hidden>Produk tidak ditemukan. Coba kata lain, misalnya “macrame”.</p>
     </section>
+    <section id="warna"><h2>Pilihan warna</h2><p>Ketuk warna yang kamu mau. Warnanya otomatis terpilih di data pesanan.</p>
+<h3>Warna lonceng</h3><div class="warna"><button type="button" data-jenis="lonceng" data-warna="Pink" aria-pressed="false"><img src="assets/img/warna/lonceng-pink.jpg" alt="Lonceng pink" loading="lazy">Pink</button><button type="button" data-jenis="lonceng" data-warna="Merah" aria-pressed="false"><img src="assets/img/warna/lonceng-merah.jpg" alt="Lonceng merah" loading="lazy">Merah</button><button type="button" data-jenis="lonceng" data-warna="Ungu" aria-pressed="false"><img src="assets/img/warna/lonceng-ungu.jpg" alt="Lonceng ungu" loading="lazy">Ungu</button><button type="button" data-jenis="lonceng" data-warna="Biru" aria-pressed="false"><img src="assets/img/warna/lonceng-biru.jpg" alt="Lonceng biru" loading="lazy">Biru</button><button type="button" data-jenis="lonceng" data-warna="Hijau" aria-pressed="false"><img src="assets/img/warna/lonceng-hijau.jpg" alt="Lonceng hijau" loading="lazy">Hijau</button><button type="button" data-jenis="lonceng" data-warna="Kuning" aria-pressed="false"><img src="assets/img/warna/lonceng-kuning.jpg" alt="Lonceng kuning" loading="lazy">Kuning</button><button type="button" data-jenis="lonceng" data-warna="Putih" aria-pressed="false"><img src="assets/img/warna/lonceng-putih.jpg" alt="Lonceng putih" loading="lazy">Putih</button><button type="button" data-jenis="lonceng" data-warna="Hitam" aria-pressed="false"><img src="assets/img/warna/lonceng-hitam.jpg" alt="Lonceng hitam" loading="lazy">Hitam</button></div>
+<h3>Warna macrame</h3><div class="warna"><button type="button" data-jenis="macrame" data-warna="Pink" aria-pressed="false"><img src="assets/img/warna/macrame-pink.jpg" alt="Macrame pink" loading="lazy">Pink</button><button type="button" data-jenis="macrame" data-warna="Merah" aria-pressed="false"><img src="assets/img/warna/macrame-merah.jpg" alt="Macrame merah" loading="lazy">Merah</button><button type="button" data-jenis="macrame" data-warna="Ungu" aria-pressed="false"><img src="assets/img/warna/macrame-ungu.jpg" alt="Macrame ungu" loading="lazy">Ungu</button><button type="button" data-jenis="macrame" data-warna="Biru" aria-pressed="false"><img src="assets/img/warna/macrame-biru.jpg" alt="Macrame biru" loading="lazy">Biru</button><button type="button" data-jenis="macrame" data-warna="Hijau" aria-pressed="false"><img src="assets/img/warna/macrame-hijau.jpg" alt="Macrame hijau" loading="lazy">Hijau</button><button type="button" data-jenis="macrame" data-warna="Kuning" aria-pressed="false"><img src="assets/img/warna/macrame-kuning2.jpg" alt="Macrame kuning" loading="lazy">Kuning</button><button type="button" data-jenis="macrame" data-warna="Cokelat" aria-pressed="false"><img src="assets/img/warna/macrame-cokelat.jpg" alt="Macrame cokelat" loading="lazy">Cokelat</button><button type="button" data-jenis="macrame" data-warna="Hitam" aria-pressed="false"><img src="assets/img/warna/macrame-hitam.jpg" alt="Macrame hitam" loading="lazy">Hitam</button></div>
+</section>
     <section id="promo">
       <h2>Daftar harga dan promo</h2>
       <div class="grid poster">
@@ -115,8 +125,8 @@
           </select></label
         >
         <label id="l-alamat" hidden>Alamat<input id="alamat" maxlength="255" /></label>
-<label id="l-lonceng" hidden>Warna lonceng<select id="lonceng"><option>Pink</option><option>Biru</option><option>Kuning</option><option>Merah</option></select></label>
-<label id="l-macrame" hidden>Warna macrame<select id="macrame"><option>Pink</option><option>Biru</option><option>Kuning</option><option>Merah</option></select></label>
+<label id="l-lonceng" hidden>Warna lonceng<select id="lonceng"><option>Pink</option><option>Merah</option><option>Ungu</option><option>Biru</option><option>Hijau</option><option>Kuning</option><option>Putih</option><option>Hitam</option></select></label>
+<label id="l-macrame" hidden>Warna macrame<select id="macrame"><option>Pink</option><option>Merah</option><option>Ungu</option><option>Biru</option><option>Hijau</option><option>Kuning</option><option>Cokelat</option><option>Hitam</option></select></label>
 <label>Catatan<textarea id="note"></textarea></label>
         <button class="btn">Kirim pesanan ke WhatsApp</button
         ><small>Kirim fotomu di chat WhatsApp setelah pesan terkirim.</small>
@@ -136,5 +146,14 @@
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
     <script src="assets/js/animasi.js"></script>
   <div id="toast" role="status"></div>
+<script>
+  for (const j of ["lonceng", "macrame"]) {
+    const s = document.getElementById(j);
+    const tombol = document.querySelectorAll(`[data-jenis="${j}"]`);
+    const tandai = () => tombol.forEach((b) => b.setAttribute("aria-pressed", b.dataset.warna === s.value));
+    tombol.forEach((b) => (b.onclick = () => { s.value = b.dataset.warna; tandai(); beriTahu(`Warna ${j}: ${s.value}`); }));
+    s.onchange = tandai;
+  }
+</script>
 </body>
 </html>
