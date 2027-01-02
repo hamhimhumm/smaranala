@@ -9,8 +9,8 @@ const P = [
   ["Mini album tanpa cetak", 10000, "Satuan", "", "album-polos"],
   ["Lonceng saja", 2000, "Satuan", "", "lonceng"],
   ["Macrame saja", 6000, "Satuan", "", "macrame"],
-  ["Frame Kecil", 5000, "Frame kecil, sudah include cetak foto", "", "frame-kecil"],
-  ["Frame Photostrip", 6000, "Frame photostrip, sudah include cetak foto", "", "frame-photostrip"],
+  ["Frame Kecil", 3000, "Frame kecil, Tanpa cetak foto", "", "frame-kecil"],
+  ["Frame Photostrip", 3000, "Frame photostrip, Tanpa cetak foto", "", "frame-photostrip"],
 ];
 const $ = (id) => document.getElementById(id);
 const rp = (n) => "Rp" + n.toLocaleString("id-ID");
